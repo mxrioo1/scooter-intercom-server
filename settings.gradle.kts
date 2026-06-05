@@ -6,7 +6,7 @@ pluginManagement {
     }
 }
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositoriesMode.set(RepositoriesMode.PRESERVE_MAVEN_CENTRAL) // Cambiado para evitar conflictos de repositorios
     repositories {
         google()
         mavenCentral()
