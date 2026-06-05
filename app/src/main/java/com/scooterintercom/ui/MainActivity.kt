@@ -44,7 +44,7 @@ import kotlinx.coroutines.launch
 import java.io.File
 
 // ⚠️ CAMBIA ESTA URL por tu servidor de señalización WebSocket
-private const val SIGNALING_URL = "wss://your-signaling-server.com"
+private const val SIGNALING_URL = "wss://scooter-intercom-server.onrender.com"
 private const val ROOM_ID = "scooter-room-001"
 
 class MainActivity : ComponentActivity() {
